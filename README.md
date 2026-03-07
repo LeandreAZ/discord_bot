@@ -76,8 +76,6 @@ py bot.py
 
 Once the bot is running, it will automatically connect to Discord and listen for commands and background tasks.
 
-You can also add this bot on your server via this hyperlink : `https://leandre-ribeiro-goncalves.com/memora`
-
 ## Commands
 
 **/tempban @user duration:120s reason:"Spam"**  
